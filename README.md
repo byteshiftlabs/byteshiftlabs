@@ -35,8 +35,6 @@ I'm currently looking for open-source projects to contribute to. When contributi
 Work reviewed and accepted into other people's projects.
 
 <!-- PATCHES:START -->
-_Generated automatically from torvalds/linux and Patchwork._
-
 **Applied to mainline (`main`)**
 
 - [perf stat: Document task-clock/cpu-clock in TIMINGS](https://github.com/torvalds/linux/commit/d6f751c7adadf305d90001e86943af65ac75ef8f) — 2026-09-23
