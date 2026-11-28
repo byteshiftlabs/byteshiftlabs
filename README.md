@@ -34,7 +34,23 @@ I'm currently looking for open-source projects to contribute to. When contributi
 
 Work reviewed and accepted into other people's projects.
 
-- [torvalds/linux](https://github.com/torvalds/linux) *(my [patches](https://lore.kernel.org/all/?q=f%3Achrismelnu%40gmail.com+OR+tc%3Achrismelnu%40gmail.com))*
+<!-- PATCHES:START -->
+_Generated automatically from torvalds/linux and Patchwork._
+
+**Applied to mainline (`main`)**
+
+- [perf stat: Document task-clock/cpu-clock in TIMINGS](https://github.com/torvalds/linux/commit/d6f751c7adadf305d90001e86943af65ac75ef8f) — 2026-09-23
+- [MAINTAINERS: add missing entry for b53.rst](https://github.com/torvalds/linux/commit/6b2462f07cb74cd0a5cb868b36c09e9f51f56d3f) — 2026-09-22
+- [Documentation: netvsc: Remove stale "not yet supported" XDP_REDIRECT note](https://github.com/torvalds/linux/commit/9eab111e765729e93087ff86a2ec9b2ae42d0fa5) — 2026-09-02
+
+**Applied to a subsystem tree, not yet in mainline**
+
+- [[1/2] Documentation: dsa: b53: fix stale tagging-support section](https://patchwork.kernel.org/project/netdevbpf/patch/20260922211439.369917-1-chrismelnu@gmail.com/) — `netdev/net.git`, 2026-09-29
+
+**Pending review**
+
+- [PCI: vgaarb: Remove stale "not implemented" notes from docs](https://patchwork.kernel.org/project/linux-pci/patch/20260807200639.172487-1-chrismelnu@gmail.com/) — new
+<!-- PATCHES:END -->
 
 ---
 
