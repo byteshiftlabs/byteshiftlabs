@@ -91,8 +91,8 @@ def apply_notice(patch_id):
 
 
 def build_block(mainline, subsystem, pending):
-    lines = ["_Generated automatically from torvalds/linux and Patchwork. Last update: "
-             f"{__import__('datetime').date.today().isoformat()}._", ""]
+    # No timestamp here: a daily-changing line would make the workflow commit every day.
+    lines = ["_Generated automatically from torvalds/linux and Patchwork._", ""]
 
     lines.append("**Applied to mainline (`main`)**")
     lines.append("")
