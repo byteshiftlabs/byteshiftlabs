@@ -35,7 +35,7 @@ I'm currently looking for open-source projects to contribute to. When contributi
 Work reviewed and accepted into other people's projects.
 
 <!-- PATCHES:START -->
-_Generated automatically from torvalds/linux and Patchwork. Last update: 2026-11-28._
+_Generated automatically from torvalds/linux and Patchwork._
 
 **Applied to mainline (`main`)**
 
