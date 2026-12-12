@@ -65,7 +65,6 @@ Projects I build for fun with AI — not only to learn the foundations behind th
 <tr><th>Project</th><th>Description</th></tr>
 </thead>
 <tbody>
-<tr><td><a href="https://github.com/byteshiftlabs/thunderos">⚡&nbsp;thunderos</a></td><td>Lightweight RISC-V operating system — a clean foundation for OS development and embedded systems experimentation.</td></tr>
 <tr><td><a href="https://github.com/byteshiftlabs/gates">⚙️&nbsp;gates</a></td><td>C-to-VHDL compiler. Parses a useful subset of C and emits synthesizable VHDL for hardware generation.</td></tr>
 <tr><td><a href="https://github.com/byteshiftlabs/llmdb">🔭&nbsp;llmdb</a></td><td>GDB/MI MCP server that exposes interactive debugging as tools an LLM can call — set breakpoints, step through code, inspect variables, and read backtraces.</td></tr>
 <tr><td><a href="https://github.com/byteshiftlabs/gbglow">🎮&nbsp;gbglow</a></td><td>A GameBoy emulator.</td></tr>
