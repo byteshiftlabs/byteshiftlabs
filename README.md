@@ -54,7 +54,7 @@ Work reviewed and accepted into other people's projects.
 
 ## Featured
 
-Projects I build for fun with AI — not only to learn the foundations behind them in depth, but to test the limits of my AI tools. My contributions to other people's open-source projects are below, under Upstream Contributions / In Progress / Blocked.
+Projects I build for fun with AI — not only to learn the foundations behind them in depth, but to test the limits of my AI tools. My contributions to other people's open-source projects are below, under Upstream Contributions and In Progress and Blocked.
 
 <table>
 <colgroup>
@@ -76,18 +76,16 @@ More byteshiftlabs work is in development and not yet published.
 
 ---
 
-## In Progress
+## In Progress and Blocked
 
 Work on other people's repos that I'm actively working on right now.
 
 - [zephyrproject-rtos/zephyr](https://github.com/zephyrproject-rtos/zephyr) *(fork [PR #1](https://github.com/byteshiftlabs/zephyr/pull/1))* — BCM2837 legacy interrupt controller driver for the Raspberry Pi 3B, SMP support still stubbed. Work in progress on my own fork; not yet decided whether to submit upstream.
 
-## Blocked
-
-Work on other people's repos that is paused — either waiting on a maintainer, or because I'm not sure yet whether it's worth pursuing further.
+Work that is paused — either waiting on a maintainer, or because I'm not sure yet whether it's worth pursuing further.
 
 <details>
-<summary><b>Show more</b></summary>
+<summary><b>Show paused work</b></summary>
 
 - [PCSX2/pcsx2](https://github.com/PCSX2/pcsx2) — my intention was to add full TLB support, something users have asked for in PCSX2's own issues (*[#11910](https://github.com/PCSX2/pcsx2/issues/11910)*); I'd been designing and building my own ASID-contention tracker locally toward that. Not pushed anywhere yet.
 - [kannagi0303/yt-dlp-gui-v2](https://github.com/kannagi0303/yt-dlp-gui-v2) — Ubuntu platform support, done on a local branch. Undecided whether it's worth opening as a PR upstream.
@@ -141,16 +139,6 @@ Work on other people's repos that is paused — either waiting on a maintainer, 
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white"/>
 </p>
 
-
-## Workflow & Process
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bitbucket-0047B3?style=for-the-badge&logo=bitbucket&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scaled_Agile-009CDE?style=for-the-badge&logo=agile&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Agile-22A7E0?style=for-the-badge&logo=scrumalliance&logoColor=white"/>
-</p>
 
 ## Starting With
 
